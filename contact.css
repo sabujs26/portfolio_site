@@ -1,0 +1,127 @@
+
+.contact-section.container {
+      display: flex;
+      gap: 3rem;
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+      color: #fff;
+    }
+    .contact-left p {
+  margin-bottom: 15px; 
+}
+
+
+    .contact-left {
+      flex: 0 0 55%;
+      background: linear-gradient(135deg, #6a7ff0 0%, #4a53c1 100%);
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(74, 83, 193, 0.3);
+    }
+
+    .contact-right {
+      flex: 0 0 45%;
+      background: linear-gradient(135deg, #3de8cc 0%, #0ca890 100%);
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(12, 168, 144, 0.3);
+    }
+    
+    
+
+    
+    .social-links a {
+      display: inline-block;
+      margin-right: 15px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+      filter: brightness(1);
+    }
+
+    .social-links a:hover {
+      transform: scale(1.2);
+      filter: brightness(1.3);
+    }
+
+    .contact-right form label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: 600;
+    }
+
+    .contact-right form input,
+    .contact-right form textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background: rgba(255 255 255 / 0.15);
+      color: #fff;
+      font-size: 1rem;
+      outline: none;
+      transition: background 0.3s ease;
+    }
+
+    .contact-right form input:focus,
+    .contact-right form textarea:focus {
+      background: rgba(255 255 255 / 0.3);
+    }
+
+    .contact-right form .btn {
+      margin-top: 20px;
+      background-color: #4ca3dd;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      color: white;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-right form .btn:hover {
+      background-color: #3a82c1;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transition: opacity 1s ease-out;
+    }
+
+    .appear {
+      opacity: 1 !important;
+    }
+
+    .slide-in-left {
+      transform: translateX(-50px);
+      opacity: 0;
+      transition: all 0.7s ease-out;
+    }
+
+    .slide-in-left.appear {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    .slide-in-right {
+      transform: translateX(50px);
+      opacity: 0;
+      transition: all 0.7s ease-out;
+    }
+
+    .slide-in-right.appear {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section.container {
+        flex-direction: column;
+      }
+      .contact-left, .contact-right {
+        flex: 1 0 100%;
+      }
+      .contact-right {
+        margin-top: 30px;
+      }
+    }
